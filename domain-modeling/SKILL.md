@@ -2,7 +2,7 @@
 name: domain-modeling
 description: Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.
 metadata:
-  source: https://github.com/mattpocock/skills/tree/9d775f407fb7/skills/engineering/domain-modeling
+  source: https://github.com/mattpocock/skills/tree/f72828b19631/skills/engineering/domain-modeling
 disable-model-invocation: true
 ---
 
@@ -12,7 +12,7 @@ Actively build and sharpen the project's domain model as you design. This is the
 
 ## File structure
 
-Most repos have a single context:
+Most repos have a single [bounded context](https://martinfowler.com/bliki/BoundedContext.html), in the DDD sense:
 
 ```
 /
