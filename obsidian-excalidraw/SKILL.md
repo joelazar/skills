@@ -48,7 +48,7 @@ X private export path="Drawings/Flow.excalidraw.md" out="Drawings/Flow.png" them
 X private result requestId=flow-2
 ```
 
-Edit loop: `open path=…` (opens a tab in Joe's Obsidian) → `read source=live detail=elements` → `apply` with `expectedRevision` from that read, actual ids, and a new `requestId` → `result` → `export` → Read the PNG at `~/Obsidian/<vault>/<out>`. Operations: `add`, `update`, `delete`, `connect`, `group`, `ungroup`, `image`, `latex`.
+Edit loop: `open path=…` (opens a tab in the user's Obsidian) → `read source=live detail=elements` → `apply` with `expectedRevision` from that read, actual ids, and a new `requestId` → `result` → `export` → Read the PNG at `~/Obsidian/<vault>/<out>`. Operations: `add`, `update`, `delete`, `connect`, `group`, `ungroup`, `image`, `latex`.
 
 - **Write commands (`create`, `apply`, `export`, `script`) print nothing.** Run `result requestId=<id>` and check `ok: true` and `persistence: "saved"`. Exit code 0 alone proves nothing.
 - Every write needs a fresh `requestId`; reusing one with different content fails.

@@ -1,6 +1,6 @@
 ---
 name: review-voice
-description: Joe's voice for PR review comments. Use when drafting review comments, suggestions, or summaries that will be posted on GitHub.
+description: The user's voice for PR review comments. Use when drafting review comments, suggestions, or summaries that will be posted on GitHub.
 disable-model-invocation: true
 ---
 
