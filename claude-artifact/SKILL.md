@@ -2,6 +2,7 @@
 name: claude-artifact
 description: "Publish an HTML or Markdown file as a claude.ai artifact: a hosted page with a link. Use when asked for an artifact, a shareable page or report link, or to update an existing claude.ai/artifact URL."
 allowed-tools: [Bash, Read, Write]
+disable-model-invocation: true
 ---
 
 # Claude artifact

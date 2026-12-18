@@ -4,6 +4,7 @@ description: Use this skill whenever the user wants to do anything with PDF file
 license: Complete terms in LICENSE.txt
 metadata:
   source: https://github.com/anthropics/skills/tree/1780c5e5a552/skills/pdf
+disable-model-invocation: true
 ---
 
 # PDF Processing Guide
